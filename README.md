@@ -37,9 +37,8 @@ brew uninstall --zap --cask echophrase
 
 The cask points at signed, notarized `.dmg` release assets published to
 [imperium42/echophrase-releases](https://github.com/imperium42/echophrase-releases).
-The app's source code stays private (`dylanh724/echophrase`); this tap and the
-releases repo exist solely to make the built artifacts publicly installable.
+Echophrase is free and open source (MPL-2.0) at
+[Imperium42/echophrase](https://github.com/Imperium42/echophrase); this tap and the
+releases repo make the signed builds easy to install.
 
-This tap currently tracks a single channel (beta, since the product hasn't cut a
-stable release yet). When a stable channel exists, the cask will switch to
-tracking stable tags only.
+This tap tracks the stable release channel.
