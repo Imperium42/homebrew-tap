@@ -1,6 +1,6 @@
 cask "echophrase" do
-  version "1.0.1"
-  sha256 "e5b8adb23edc578f2a88c02ba5d96322d5caeaff10997f9b24a78799d1f5252e"
+  version "1.1.0"
+  sha256 "3d9af55c79fff40e95773d31b74e26eee1c815cad6d26a5294a8e27e239190dc"
 
   url "https://github.com/imperium42/echophrase-releases/releases/download/v#{version}/Echophrase_#{version}_aarch64.dmg"
   name "Echophrase"
